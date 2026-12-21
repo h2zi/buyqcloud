@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/pterm/pterm v0.12.85
-	github.com/spf13/cast v1.10.0
+	github.com/spf13/cast v1.11.0
 	github.com/tencentcloud/tencentcloud-sdk-go/tencentcloud/common v1.3.228
 	github.com/tencentcloud/tencentcloud-sdk-go/tencentcloud/lighthouse v1.3.228
 	golang.org/x/time v0.16.0
